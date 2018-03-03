@@ -1,4 +1,4 @@
-### Corpora
+## Corpora
 
 Some datasets (i.e., __gold-standard corpora__) which can be publicly distributed are available in the `datatsets` directory of this repository [[1](#notes)].
 
@@ -20,11 +20,18 @@ Alternatively, corpora can be publicly accessed at the following links:
 |[NCBI disease](https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/)| Scientific Article | Gold | diseases|[link](http://www.sciencedirect.com/science/article/pii/S1532046413001974)|
 |[S800](http://species.jensenlab.org/)| Scientific Article | Gold | species|[link](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065390)|
 
+### Multi-Level Event Extraction (MLEE) Corpus
+
+The MLEE corpus [[3](#notes)] was obtained [here](http://www.nactem.ac.uk/MLEE/). We used [`standoff2conll`](https://github.com/spyysalo/standoff2conll) to convert it to the IOB format, with the following command:
+
+`python2 standoff2conll.py path/to/original_format_corpora/MLEE-1.0.2-rev1/standoff/full -t Cell_proliferation Development Blood_vessel_development Death Breakdown Remodeling Growth Synthesis Gene_expression Transcription Catabolism Phosphorylation Dephosphorylation Localization Binding Regulation Positive_regulation Negative_regulation Planned_process -s IOB > MLEE_IOBES.tsv`
+
 ## Word embeddings
 
-Word embeddings derived from a combination of __PubMed__ and __PMC__ texts along with a recent English __Wikipedia__ dump (optimal for sequence processing tasks in the biomedical domain) can be obtained [here](http://bio.nlplab.org/#word-vectors) [[2](#citations)].
+Word embeddings derived from a combination of __PubMed__ and __PMC__ texts along with a recent English __Wikipedia__ dump (optimal for sequence processing tasks in the biomedical domain) can be obtained [here](http://bio.nlplab.org/#word-vectors) [[2](#notes)].
 
 #### Notes
 
 1. Many of these datasets were obtained from [https://github.com/cambridgeltl/MTL-Bioinformatics-2016/tree/master/data](https://github.com/cambridgeltl/MTL-Bioinformatics-2016/tree/master/data)
 2. Moen, S. P. F. G. H., & Ananiadou, T. S. S. (2013). Distributional semantics resources for biomedical text processing. In Proceedings of the 5th International Symposium on Languages in Biology and Medicine, Tokyo, Japan (pp. 39-43).
+3. Sampo Pyysalo, Tomoko Ohta, Makoto Miwa, Han-Cheol Cho, Jun'ichi Tsujii and Sophia Ananiadou. Event extraction across multiple levels of biological organization. Bioinformatics (2012) 28(18):i575-i581.
