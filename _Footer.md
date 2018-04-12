@@ -1,0 +1,3 @@
+1. Many of these datasets were obtained from [https://github.com/cambridgeltl/MTL-Bioinformatics-2016/](https://github.com/cambridgeltl/MTL-Bioinformatics-2016/)
+2. Moen, S. P. F. G. H., & Ananiadou, T. S. S. (2013). Distributional semantics resources for biomedical text processing. In Proceedings of the 5th International Symposium on Languages in Biology and Medicine, Tokyo, Japan (pp. 39-43).
+3. Sampo Pyysalo, Tomoko Ohta, Makoto Miwa, Han-Cheol Cho, Jun'ichi Tsujii and Sophia Ananiadou. Event extraction across multiple levels of biological organization. Bioinformatics (2012) 28(18):i575-i581.
