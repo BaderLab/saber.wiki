@@ -24,7 +24,7 @@ Alternatively, corpora can be publicly accessed at the following links:
 
 The MLEE corpus [[3](#notes)] was obtained [here](http://www.nactem.ac.uk/MLEE/). We used [`standoff2conll`](https://github.com/spyysalo/standoff2conll) to convert it to the IOB format, with the following command:
 
-`python2 standoff2conll.py path/to/original_format_corpora/MLEE-1.0.2-rev1/standoff/full -t Cell_proliferation Development Blood_vessel_development Death Breakdown Remodeling Growth Synthesis Gene_expression Transcription Catabolism Phosphorylation Dephosphorylation Localization Binding Regulation Positive_regulation Negative_regulation Planned_process -s IOB > MLEE_IOBES.tsv`
+`python2 standoff2conll.py path/to/original_format_corpora/MLEE-1.0.2-rev1/standoff/full -t Cell_proliferation Development Blood_vessel_development Death Breakdown Remodeling Growth Synthesis Gene_expression Transcription Catabolism Phosphorylation Dephosphorylation Localization Binding Regulation Positive_regulation Negative_regulation Planned_process -s IOB > MLEE_IOB.tsv`
 
 ## Word embeddings
 
