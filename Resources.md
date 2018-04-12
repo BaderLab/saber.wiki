@@ -29,9 +29,3 @@ The MLEE corpus [[3](#notes)] was obtained [here](http://www.nactem.ac.uk/MLEE/)
 ## Word embeddings
 
 Word embeddings derived from a combination of __PubMed__ and __PMC__ texts along with a recent English __Wikipedia__ dump (optimal for sequence processing tasks in the biomedical domain) can be obtained [here](http://bio.nlplab.org/#word-vectors) [[2](#notes)].
-
-#### Notes
-
-1. Many of these datasets were obtained from [https://github.com/cambridgeltl/MTL-Bioinformatics-2016/](https://github.com/cambridgeltl/MTL-Bioinformatics-2016/)
-2. Moen, S. P. F. G. H., & Ananiadou, T. S. S. (2013). Distributional semantics resources for biomedical text processing. In Proceedings of the 5th International Symposium on Languages in Biology and Medicine, Tokyo, Japan (pp. 39-43).
-3. Sampo Pyysalo, Tomoko Ohta, Makoto Miwa, Han-Cheol Cho, Jun'ichi Tsujii and Sophia Ananiadou. Event extraction across multiple levels of biological organization. Bioinformatics (2012) 28(18):i575-i581.
