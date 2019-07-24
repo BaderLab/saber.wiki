@@ -1,9 +1,10 @@
 ## Code Style Guide
 
-This project follows the [Google Style Guide for Python](https://google.github.io/styleguide/pyguide.html) with few exceptions. 
+This project follows the [Google Style Guide for Python](https://google.github.io/styleguide/pyguide.html) with few exceptions. Other things of note:
 
 - We use the [flake8](https://pypi.org/project/flake8/) linter. On VSCode, this can be selected/installed by opening the command palate and choosing: `Python: Select Linter` > `flake8`.
 - We set a maximum line length of 100. The `tox.ini` file in this packages repository specifies this, overwriting `flake8`'s default line length (79).
+- In VSCode, you can install [autoDocstring](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring) and select `Google` in `Docstring Format` to automatically fill in docstrings formatted according to the Google Style Guide.
 
 ### Refactoring
 
