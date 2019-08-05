@@ -47,7 +47,7 @@ pip install .
 cd ../
 rm -r seqeval
 
-# Install Apex (optional)
+# Install Apex (OPTIONAL)
 git clone https://github.com/NVIDIA/apex
 cd apex
 python setup.py install --cpp_ext --cuda_ext
