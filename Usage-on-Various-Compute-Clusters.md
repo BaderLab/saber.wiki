@@ -8,13 +8,13 @@ These instructions will be written for the [Béluga](https://docs.computecanada.
 
 Start by SSH'ing into a login node, e.g.
 
-```bash
+```sh
 ssh <username>@beluga.computecanada.ca
 ```
 
 Then clone the repo to your `PROJECT` folder
 
-```
+```sh
 # "def-someuser" will be the group you belong to
 cd ~/projects/<def-someuser>/<username>
 git https://github.com/BaderLab/saber.git
@@ -23,7 +23,7 @@ cd saber
 
 Next, we will create an environment and install the package and all its dependencies. Note, you only need to do this _once_.
 
-```
+```sh
 # Path to where the enviornment will be created
 ENV_DIR=~/saber
 
@@ -59,7 +59,7 @@ rm -r apex
 
 Make a directory to store your datasets, e.g.
 
-```
+```sh
 mkdir datasets
 ```
 
@@ -71,7 +71,7 @@ Because the compute nodes are air-gapped, you will need to download a BERT model
 
 - If you want to use the default BERT model (BioBert V1.1. ; recommended), simply call a training session and cancel it as soon as training begins
 
-```
+```sh
 python -m saber.cli.train --dataset_folder path/to/dataset
 ```
 
@@ -83,7 +83,7 @@ python -m saber.cli.train --dataset_folder path/to/dataset
  
 To train the model, you will need to create a `train.sh` script. For example:
 
-```bash
+```sh
 #!/bin/bash
 #SBATCH --account=def-someuser
 # Requested resources
@@ -102,18 +102,21 @@ To train the model, you will need to create a `train.sh` script. For example:
 # salloc --account=def-someuser --nodes=1 --mem=0 --gres=gpu:1 --cpus-per-task=10 --time=0:30:00
 
 # Load required models and activate the enviornment
-ENVDIR=~/saber/
+ENVDIR=~/saber
+WORKDIR=/home/johnmg/projects/def-gbader/johnmg/saber
 
 module load python/3.7 cuda/10.0
-source $ENVDIR/env/bin/activate
+source $ENVDIR/bin/activate
+
+cd $WORKDIR
 
 # Train the model
-python -m saber.cli.train --dataset_folder
+python -m saber.cli.train --dataset_folder path/to/dataset
 ```
 
 Submit this job with `sbatch train.sh`. To run the same job interactively, use
 
-```
+```sh
 salloc --account=def-someuser --nodes=1 --mem=0 --gres=gpu:1 --cpus-per-task=10 --time=0:30:00
 ```
 
