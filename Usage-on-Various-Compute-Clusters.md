@@ -9,22 +9,23 @@ These instructions will be written for the [Béluga](https://docs.computecanada.
 Start by SSH'ing into a login node, e.g.
 
 ```sh
-ssh <username>@beluga.computecanada.ca
+$ ssh <username>@beluga.computecanada.ca
 ```
 
 Then clone the repo to your `PROJECT` folder
 
 ```sh
 # "def-someuser" will be the group you belong to
-cd ~/projects/<def-someuser>/<username>
-git clone https://github.com/BaderLab/saber.git
-cd saber
+$ PROJECT_DIR = ~/projects/<def-someuser>/<username>
+$ cd $PROJECT_DIR
+$ git clone https://github.com/BaderLab/saber.git
+$ cd saber
 ```
 
 Next, we will create an environment and install the package and all its dependencies. Note, you only need to do this _once_.
 
 ```sh
-# Path to where the enviornment will be created
+# Path to where the environment will be created
 ENV_DIR=~/saber
 
 # Create a virtual environment
@@ -60,7 +61,7 @@ rm -r apex
 Make a directory to store your datasets, e.g.
 
 ```sh
-mkdir datasets
+mkdir $PROJECT_DIR/saber/datasets
 ```
 
 Place any datasets you would like to train on in this folder.
