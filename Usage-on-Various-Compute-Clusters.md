@@ -54,6 +54,9 @@ $ source $ENV/bin/activate
 (saber) $  python setup.py install --cpp_ext --cuda_ext
 (saber) $  cd ..
 (saber) $  rm -r apex
+
+# Keep track of all requirements in this env so it can be recreated (OPTIONAL)
+(saber) $ pip freeze > cc_requirements.txt
 ```
 
 ### Downloading the datasets
