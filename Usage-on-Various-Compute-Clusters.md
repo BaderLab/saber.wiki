@@ -34,9 +34,9 @@ source $ENV/bin/activate
 pip install --upgrade pip
 
 # Packages available in the CC wheelhouse
-pip install torch pytorch_transformers scikit-learn Flask keras spacy nltk neuralcoref --no-index
+pip install scikit-learn torch pytorch_transformers Keras-Preprocessing spacy nltk neuralcoref --no-index
 
-# Install saber
+# Install Saber
 git checkout development
 pip install -e .
 
