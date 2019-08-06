@@ -17,7 +17,7 @@ Then clone the repo to your `PROJECT` folder
 ```sh
 # "def-someuser" will be the group you belong to
 cd ~/projects/<def-someuser>/<username>
-git https://github.com/BaderLab/saber.git
+git clone https://github.com/BaderLab/saber.git
 cd saber
 ```
 
