@@ -26,34 +26,34 @@ Next, we will create an environment and install the package and all its dependen
 
 ```sh
 # Path to where the environment will be created
-ENV_DIR=~/saber
+$ ENV_DIR=~/saber
 
 # Create a virtual environment
-module load python/3.7 cuda/10.0
-virtualenv --no-download --python=python3.7 $ENV
-source $ENV/bin/activate
-pip install --upgrade pip
+$ module load python/3.7 cuda/10.0
+$ virtualenv --no-download --python=python3.7 $ENV
+$ source $ENV/bin/activate
+(saber) $ pip install --upgrade pip
 
 # Packages available in the CC wheelhouse
-pip install scikit-learn torch pytorch_transformers Keras-Preprocessing spacy nltk neuralcoref --no-index
+(saber) $ pip install scikit-learn torch pytorch_transformers Keras-Preprocessing spacy nltk neuralcoref --no-index
 
 # Install Saber
-git checkout development
-pip install -e .
+(saber) $ git checkout development
+(saber) $ pip install -e .
 
 # Install seqeval fork (TEMPORARY)
-git clone https://github.com/JohnGiorgi/seqeval.git
-cd seqeval
-pip install .
-cd ../
-rm -r seqeval
+(saber) $ git clone https://github.com/JohnGiorgi/seqeval.git
+(saber) $ cd seqeval
+(saber) $ pip install .
+(saber) $ cd ../
+(saber) $ rm -r seqeval
 
 # Install Apex (OPTIONAL)
-git clone https://github.com/NVIDIA/apex
-cd apex
-python setup.py install --cpp_ext --cuda_ext
-cd ..
-rm -r apex
+(saber) $  git clone https://github.com/NVIDIA/apex
+(saber) $  cd apex
+(saber) $  python setup.py install --cpp_ext --cuda_ext
+(saber) $  cd ..
+(saber) $  rm -r apex
 ```
 
 ### Downloading the datasets
@@ -61,7 +61,7 @@ rm -r apex
 Make a directory to store your datasets, e.g.
 
 ```sh
-mkdir $PROJECT_DIR/saber/datasets
+(saber) $ mkdir $PROJECT_DIR/saber/datasets
 ```
 
 Place any datasets you would like to train on in this folder.
@@ -73,7 +73,7 @@ Because the compute nodes are air-gapped, you will need to download a BERT model
 - If you want to use the default BERT model (BioBert V1.1. ; recommended), simply call a training session and cancel it as soon as training begins
 
 ```sh
-python -m saber.cli.train --dataset_folder path/to/dataset
+(saber) $ python -m saber.cli.train --dataset_folder path/to/dataset
 ```
 
 - If you want to use one of the BERT models from [pytorch-transformers](https://huggingface.co/pytorch-transformers/index.html) (see [here](https://huggingface.co/pytorch-transformers/pretrained_models.html) for list of pre-trained BERT models), first set `saber.constants.PRETRAINED_BERT_MODEL` to your model name and run a training session, cancelling it as soon as training begins (as above).
@@ -115,7 +115,7 @@ cd $WORKDIR
 python -m saber.cli.train --dataset_folder path/to/dataset
 ```
 
-Submit this job with `sbatch train.sh`. To run the same job interactively, use
+Submit this job to the queue with `sbatch train.sh`. To run the same job interactively, use
 
 ```sh
 salloc --account=def-someuser --nodes=1 --mem=0 --gres=gpu:1 --cpus-per-task=10 --time=0:30:00
