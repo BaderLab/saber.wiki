@@ -45,7 +45,7 @@ $ source $ENVDIR/bin/activate
 (saber) $ pip install -e .
 
 # Download and Install a SpaCy model (OPTIONAL ; not required for training)
-python -m spacy download en-core-web-lg
+python -m spacy download en-core-web-md
 
 # Install seqeval fork (TEMPORARY)
 (saber) $ git clone https://github.com/JohnGiorgi/seqeval.git
