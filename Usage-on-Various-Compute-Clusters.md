@@ -90,8 +90,6 @@ Because the compute nodes are air-gapped, you will need to download a BERT model
  
 To train the model, you will need to create a `train.sh` script. For example:
 
-> (TEMPORARY) Change `saber.constants.MAX_SENT_LEN` to `None`. This will pad/truncate according to the longest sentence in your dataset.
-
 ```sh
 #!/bin/bash
 #SBATCH --account=def-someuser
