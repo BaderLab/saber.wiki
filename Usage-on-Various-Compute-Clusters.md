@@ -37,6 +37,9 @@ $ source $ENV/bin/activate
 # Packages available in the CC wheelhouse
 (saber) $ pip install scikit-learn torch pytorch_transformers Keras-Preprocessing spacy nltk neuralcoref --no-index
 
+# Install the nightly build of PyTorch (TEMPORARY)
+(saber) $ pip install torch_nightly -f https://download.pytorch.org/whl/nightly/cu100/torch_nightly.html
+
 # Install Saber
 (saber) $ git checkout development
 (saber) $ pip install -e .
