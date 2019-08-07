@@ -26,12 +26,12 @@ Next, we will create an environment and install the package and all its dependen
 
 ```sh
 # Path to where the environment will be created
-$ ENV_DIR=~/saber
+$ ENVDIR=~/saber
 
 # Create a virtual environment
 $ module load python/3.7 cuda/10.0
-$ virtualenv --no-download --python=python3.7 $ENV
-$ source $ENV/bin/activate
+$ virtualenv --no-download --python=python3.7 $ENVDIR
+$ source $ENVDIR/bin/activate
 (saber) $ pip install --upgrade pip
 
 # Packages available in the CC wheelhouse
