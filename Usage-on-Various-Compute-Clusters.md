@@ -44,6 +44,9 @@ $ source $ENVDIR/bin/activate
 (saber) $ git checkout development
 (saber) $ pip install -e .
 
+# Download and Install a SpaCy model (OPTIONAL ; not required for training)
+python -m spacy download en-core-web-lg
+
 # Install seqeval fork (TEMPORARY)
 (saber) $ git clone https://github.com/JohnGiorgi/seqeval.git
 (saber) $ cd seqeval
