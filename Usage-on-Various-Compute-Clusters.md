@@ -48,11 +48,7 @@ $ source $ENVDIR/bin/activate
 python -m spacy download en-core-web-md
 
 # Install seqeval fork (TEMPORARY)
-(saber) $ git clone https://github.com/JohnGiorgi/seqeval.git
-(saber) $ cd seqeval
-(saber) $ pip install .
-(saber) $ cd ../
-(saber) $ rm -r seqeval
+(saber) $ pip install git+https://github.com/JohnGiorgi/seqeval.git
 
 # Install Apex (OPTIONAL)
 (saber) $  git clone https://github.com/NVIDIA/apex
