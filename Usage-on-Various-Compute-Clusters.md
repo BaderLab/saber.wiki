@@ -30,7 +30,7 @@ $ ENVDIR=~/saber
 
 # Create a virtual environment
 $ module load python/3.7 cuda/10.0
-$ virtualenv --no-download --python=python3.7 $ENVDIR
+$ virtualenv --no-download $ENVDIR
 $ source $ENVDIR/bin/activate
 (saber) $ pip install --upgrade pip
 
