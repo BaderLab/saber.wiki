@@ -48,11 +48,10 @@ $ source $ENVDIR/bin/activate
 (saber) $ pip install git+https://github.com/JohnGiorgi/seqeval.git
 
 # Install Apex (OPTIONAL)
-(saber) $  git clone https://github.com/NVIDIA/apex
-(saber) $  cd apex
-(saber) $  python setup.py install --cpp_ext --cuda_ext
-(saber) $  cd ..
-(saber) $  rm -r apex
+(saber) $ module load gcc/7.3.0
+(saber) $ git clone https://github.com/NVIDIA/apex
+(saber) $ cd apex
+(saber) $ python setup.py install --cpp_ext --cuda_ext
 
 # Keep track of all requirements in this env so it can be recreated (OPTIONAL)
 (saber) $ pip freeze > cc_requirements.txt
